@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Delete employee</title>
+</head>
+<body>
+    <h1>Delete employee</h1>
+    <p>Are you sure you want to delete {{ object.name }}?</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Confirm delete</button>
+    </form>
+    <p><a href="{% url 'employee_list' %}">Cancel</a></p>
+</body>
+</html>
